@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-bg: #0d0d1a;
+  --color-brand-neonBlue: #00d4ff;
+  --color-brand-hotPink: #ff006e;
+
+  --font-family-heading: "Orbitron", sans-serif;
+  --font-family-body: "Inter", sans-serif;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-brand-bg);
+    color: white;
+    font-family: var(--font-family-body);
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: var(--font-family-heading);
+  }
+}
+
+@layer utilities {
+  .neon-glow-blue {
+    box-shadow: 0 0 10px #00d4ff, 0 0 20px #00d4ff, 0 0 30px #00d4ff;
+  }
+
+  .neon-glow-pink {
+    box-shadow: 0 0 10px #ff006e, 0 0 20px #ff006e, 0 0 30px #ff006e;
+  }
+
+  .neon-text-blue {
+    text-shadow: 0 0 5px #00d4ff, 0 0 10px #00d4ff;
+  }
+
+  .neon-border-blue {
+    border: 1px solid #00d4ff;
+    box-shadow: inset 0 0 10px #00d4ff, 0 0 10px #00d4ff;
+  }
+
+  .neon-bg-gradient {
+    background: radial-gradient(circle at center, #1a1a3a 0%, #0d0d1a 100%);
+  }
+
+  .glass-panel {
+    background: rgba(25, 25, 45, 0.6);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(0, 212, 255, 0.2);
+  }
+}
